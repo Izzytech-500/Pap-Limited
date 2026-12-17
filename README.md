@@ -7,6 +7,3 @@ Single static file: `index.html` (CSS, JS and images are embedded). Open it in a
 ## Before launch
 - Add verified YouTube and social media links.
 - Confirm the Lagos branch and FUTA store addresses before adding them.
-
-## Publish with GitHub Pages
-Repository Settings > Pages > Deploy from a branch > `main` / root.
